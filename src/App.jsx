@@ -4,6 +4,8 @@ import { Routes, Route } from 'react-router-dom';
 import Favorites from './pages/Favorites.jsx';
 import NavBar from './components/NavBar.jsx';
 
+
+
 function App() {
  return (
   <div>
@@ -14,6 +16,7 @@ function App() {
         <Route path='/favorites' element={<Favorites />} />
       </Routes>
     </main>
+    
   </div>
  );
 }
